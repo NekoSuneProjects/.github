@@ -58,4 +58,74 @@ Please respect the time and love poured into each of these projects. If you enjo
 ## 📫 Contact
 
 For collaborations, questions, or permissions:
-**Discord:** `nekosunevr`
+**Discord:** `nekosunevr` or **Email:** `contact@nekosunevr.co.uk`
+
+## Professional Conduct & Security Policy
+
+Please do not spam or share false, misleading, or invalid information. We operate as a professional business and community, and we expect all members, users, and visitors to maintain a respectful and professional standard of conduct.
+
+We have **zero tolerance** for:
+
+- Cyberattacks or attempted cyberattacks
+- Unauthorised access attempts
+- Malware, ransomware, spyware, or virus distribution
+- Phishing or social engineering
+- Spam or unsolicited communications
+- Threats, harassment, intimidation, or abusive behaviour
+- Exploitation of vulnerabilities or security weaknesses
+- Any malicious activity directed towards our community, infrastructure, services, staff, or members
+
+Any individual or organisation found engaging in such activities may have their access permanently revoked and may be reported to the relevant authorities where appropriate.
+
+---
+
+## Open Source Commitment
+
+We are committed to developing and maintaining open-source software wherever possible. Our projects are actively maintained with regular updates, security improvements, and long-term support whenever feasible.
+
+If an application or service is discontinued, this simply means it has been replaced, migrated, or transferred to a newer project, application, or company as part of our continued development strategy.
+
+---
+
+## Email & Communications Notice
+
+All emails, contact form submissions, and other communications sent to our organisation may be monitored, logged, and securely retained for security, fraud prevention, auditing, and compliance purposes in accordance with applicable UK legislation, including:
+
+- UK General Data Protection Regulation (UK GDPR)
+- Data Protection Act 2018
+- Other applicable UK cybersecurity and communications legislation
+
+By contacting us, you acknowledge that communications may be retained where necessary for legitimate business, legal, or security purposes.
+
+Any attempt to:
+
+- Send spam
+- Impersonate another person or organisation
+- Distribute malware
+- Perform phishing attacks
+- Conduct denial-of-service attacks
+- Attempt unauthorised access
+- Threaten staff or community members
+- Engage in any form of cybercrime
+
+may result in evidence being preserved and your communications being reported to the appropriate parties, which may include:
+
+- Law enforcement agencies
+- National Cyber Security Centre (NCSC)
+- Internet Service Providers (ISPs)
+- Hosting providers
+- Domain registrars
+- Cybersecurity organisations
+- Relevant regulatory authorities
+
+Reports will be made where appropriate and in accordance with applicable UK law.
+
+---
+
+## Security Monitoring
+
+Our systems employ security monitoring, automated threat detection, logging, and auditing to help protect our infrastructure and community.
+
+Any malicious activity may be investigated and appropriate action taken, including account suspension, service termination, evidence preservation, and reporting to the relevant authorities.
+
+We reserve the right to refuse service or permanently ban any individual or organisation found violating these policies.
