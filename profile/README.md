@@ -60,7 +60,7 @@ Please respect the time and love poured into each of these projects. If you enjo
 For collaborations, business enquiries, support, questions, or permissions, you can contact us through any of the following:
 
 - **Discord Username:** `nekosunevr`
-- **Discord Server:** https://discord.gg/wfRmapYA5E
+- **Discord Server:** https://discord.gg/eGtYMbGyQF
 - **Matrix:** *Coming Soon*
 - **Email:** `contact@nekosunevr.co.uk`
 
