@@ -57,8 +57,14 @@ Please respect the time and love poured into each of these projects. If you enjo
 
 ## 📫 Contact
 
-For collaborations, questions, or permissions:
-**Discord:** `nekosunevr` or **Email:** `contact@nekosunevr.co.uk`
+For collaborations, business enquiries, support, questions, or permissions, you can contact us through any of the following:
+
+- **Discord Username:** `nekosunevr`
+- **Discord Server:** https://discord.gg/wfRmapYA5E
+- **Matrix:** *Coming Soon*
+- **Email:** `contact@nekosunevr.co.uk`
+
+> Additional contact methods, including our Matrix server and other official platforms, will be added as they become available. Please always use our official contact channels listed here.
 
 ## Professional Conduct & Security Policy
 
