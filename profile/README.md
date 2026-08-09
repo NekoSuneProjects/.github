@@ -128,14 +128,6 @@ Reports will be made where appropriate and in accordance with applicable UK law.
 
 ---
 
-## Security Monitoring
-
-Our systems employ security monitoring, automated threat detection, logging, and auditing to help protect our infrastructure and community.
-
-Any malicious activity may be investigated and appropriate action taken, including account suspension, service termination, evidence preservation, and reporting to the relevant authorities.
-
-We reserve the right to refuse service or permanently ban any individual or organisation found violating these policies.
-
 ## 💖 Support NekoSuneProjects
 
 If you enjoy our projects, find them useful, or would like to help support the continued development of **NekoSuneProjects**, donations are greatly appreciated. ❤️
@@ -170,6 +162,7 @@ You can support **NekoSuneProjects** using any of the following cryptocurrencies
 | 🟡 **BNB**                         | `0xAD41cD581FD06dB2589fd745BB179cA454a242ac`               |
 | 🦇 **Basic Attention Token (BAT) ETH CHAIN** | `0x7196Ec85d9FB64f1a6EA94e0E7d7f25195416F17`               |
 | ⚡ **ZBD / Bitcoin Lightning**      | `nekosunevr`   |
+| **Github Sponsor** | `https://github.com/sponsors/NekoSuneProjects` |
 
 > ⚠️ **Important:** Always verify the cryptocurrency and network before sending a donation. Sending funds to an incorrect address or unsupported network may result in permanent loss of funds.
 
