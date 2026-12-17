@@ -1,0 +1,132 @@
+{
+  "project": "NekoSuneProjects",
+  "sponsorUrl": "https://github.com/sponsors/NekoSuneProjects",
+  "wallets": [
+    {
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "value": "0xAD41cD581FD06dB2589fd745BB179cA454a242ac",
+      "icon": "◆",
+      "color": "#ab9dfa",
+      "type": "address",
+      "network": null
+    },
+    {
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "value": "38qeqyTxgakcsb8swbo4g8EnovUSX4DDNp",
+      "icon": "₿",
+      "color": "#f5a34a",
+      "type": "address",
+      "network": null
+    },
+    {
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "value": "DGVT15yeHJnSFsAy6zWx3m6grXsK7FV9kk",
+      "icon": "Ð",
+      "color": "#e2c36f",
+      "type": "address",
+      "network": null
+    },
+    {
+      "name": "Hive",
+      "symbol": "HIVE",
+      "value": "chisdealhd",
+      "icon": "⬡",
+      "color": "#f4718f",
+      "type": "account",
+      "network": null
+    },
+    {
+      "name": "Hive Dollar",
+      "symbol": "HBD",
+      "value": "chisdealhd",
+      "icon": "$",
+      "color": "#f4718f",
+      "type": "account",
+      "network": null
+    },
+    {
+      "name": "Steem",
+      "symbol": "STEEM",
+      "value": "chisdealhd",
+      "icon": "≋",
+      "color": "#83baff",
+      "type": "account",
+      "network": null
+    },
+    {
+      "name": "Steem Dollar",
+      "symbol": "SBD",
+      "value": "chisdealhd",
+      "icon": "$",
+      "color": "#83baff",
+      "type": "account",
+      "network": null
+    },
+    {
+      "name": "Blurt",
+      "symbol": "BLURT",
+      "value": "chisdealhd",
+      "icon": "B",
+      "color": "#55c7e8",
+      "type": "account",
+      "network": null
+    },
+    {
+      "name": "Solana",
+      "symbol": "SOL",
+      "value": "66paDntzNg5QSxPvcJjwHU4Av6bctp4b5tysxqwPxvFo",
+      "icon": "◎",
+      "color": "#b6a1fb",
+      "type": "address",
+      "network": null
+    },
+    {
+      "name": "USD Coin",
+      "symbol": "USDC",
+      "value": "0xAD41cD581FD06dB2589fd745BB179cA454a242ac",
+      "icon": "$",
+      "color": "#77affb",
+      "type": "address",
+      "network": null
+    },
+    {
+      "name": "Tether",
+      "symbol": "USDT",
+      "value": "0xAD41cD581FD06dB2589fd745BB179cA454a242ac",
+      "icon": "₮",
+      "color": "#5adeb3",
+      "type": "address",
+      "network": null
+    },
+    {
+      "name": "BNB",
+      "symbol": "BNB",
+      "value": "0xAD41cD581FD06dB2589fd745BB179cA454a242ac",
+      "icon": "◇",
+      "color": "#f5d45c",
+      "type": "address",
+      "network": null
+    },
+    {
+      "name": "Basic Attention Token",
+      "symbol": "BAT",
+      "value": "0x7196Ec85d9FB64f1a6EA94e0E7d7f25195416F17",
+      "icon": "▲",
+      "color": "#ff9167",
+      "type": "address",
+      "network": "Ethereum"
+    },
+    {
+      "name": "ZBD / Bitcoin Lightning",
+      "symbol": "ZBD",
+      "value": "nekosunevr",
+      "icon": "ϟ",
+      "color": "#f5d45c",
+      "type": "handle",
+      "network": "Bitcoin Lightning"
+    }
+  ]
+}
